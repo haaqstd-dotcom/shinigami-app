@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark slate-purple gradient-style background -->
+    <path
+        android:fillColor="#11111B"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle outer ring -->
+    <path
+        android:fillColor="#1E1E2E"
+        android:pathData="M54,10a44,44 0 1,0 0,88a44,44 0 1,0 0,-88z" />
+    <!-- Crimson accent crescent / halo -->
+    <path
+        android:fillColor="#E11D48"
+        android:pathData="M54,20c18.78,0 34,15.22 34,34s-15.22,34 -34,34 -34,-15.22 -34,-34 15.22,-34 34,-34zM54,26c-15.46,0 -28,12.54 -28,28s12.54,28 28,28 28,-12.54 28,-28 -12.54,-28 -28,-28z" />
+    <!-- Stylized bold "S" emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,38c-2.8,-3 -7.4,-4.6 -13.2,-4.6 -8.9,0 -14.8,4.6 -14.8,11.4 0,6.6 4.7,9.8 13.4,11.4l2.4,0.4c5.1,0.9 7.2,2.1 7.2,4.6 0,2.8 -2.8,4.6 -7.6,4.6 -4.8,0 -8.5,-1.8 -10.8,-4.9l-6.1,5.2c3.5,4.6 9.3,7.3 16.9,7.3 9.7,0 15.9,-4.7 15.9,-12.1 0,-6.7 -4.4,-10 -13.5,-11.7l-2.4,-0.4c-4.7,-0.9 -7.1,-2 -7.1,-4.5 0,-2.6 2.5,-4.3 6.6,-4.3 4,0 7.1,1.3 9.2,3.5z" />
+    <!-- Crimson blade slash accent -->
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M28,74l52,-40 2.5,3.2 -52,40z" />
+</vector>
